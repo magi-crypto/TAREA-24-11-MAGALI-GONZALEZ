@@ -1,0 +1,77 @@
+/* ==== ESTILOS GENERALES ==== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7e9ff;
+    color: #4a2a5b;
+    padding: 20px;
+}
+
+header {
+    background: #a974cc;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+    margin-bottom: 20px;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    display: inline-block;
+    background: #d9b6f2;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #4a2a5b;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #c695e8;
+    transform: scale(1.05);
+}
+
+/* GALERÍA DE IMÁGENES */
+.galeria {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.galeria img {
+    width: 250px;
+    border-radius: 10px;
+}
+
+.descargar {
+    background: #a974cc;
+    color: white;
+    padding: 6px 12px;
+    margin-top: 5px;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.descargar:hover {
+    background: #8b5db5;
+}
+
+/* CONTENEDOR DE AUDIOS Y VIDEOS */
+.media-box {
+    margin-bottom: 25px;
+    padding: 15px;
+    background: #ead7f7;
+    border-radius: 10px;
+}
